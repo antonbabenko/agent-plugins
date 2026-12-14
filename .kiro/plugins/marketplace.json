@@ -54,6 +54,19 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Development"
+    },
+    {
+      "name": "akii-seo-ai-search-optimizer",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer.git",
+        "ref": "v3.0.4"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
     }
   ]
 }
