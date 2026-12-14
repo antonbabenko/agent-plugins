@@ -99,6 +99,24 @@
         "iac"
       ],
       "version": "0.22.2"
+    },
+    {
+      "name": "akii-seo-ai-search-optimizer",
+      "source": {
+        "source": "github",
+        "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "ref": "v3.0.4"
+      },
+      "description": "Claude Code toolkit for technical SEO audits, structured data checks, content briefs, and AI search visibility research.",
+      "category": "development",
+      "keywords": [
+        "seo",
+        "technical-seo",
+        "structured-data",
+        "ai-search",
+        "content-briefs"
+      ],
+      "version": "3.0.4"
     }
   ]
 }
